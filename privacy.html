@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy policy – nmeaMixer</title>
+  <meta name="description" content="Privacy policy for the nmeaMixer Android app, developed by Sebastien Chaumontet.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <a class="brand" href="index.html">nmeaMixer</a>
+      <nav aria-label="Site">
+        <a href="index.html">Home</a>
+        <a href="privacy.html" aria-current="page">Privacy policy</a>
+        <a href="support.html">Support</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <h1>nmeaMixer privacy policy</h1>
+    <p class="meta">Effective date: 5 December 2026</p>
+
+    <p>nmeaMixer (“the app”) is developed by Sebastien Chaumontet. This policy explains what data the app handles and why.</p>
+
+    <h2>1. Data the app uses</h2>
+    <ul>
+      <li>Location: position, altitude, speed and heading, read from the phone’s GPS or from a source you configure (Bluetooth GPS, USB/UART serial, or NMEA received over TCP/UDP).</li>
+      <li>Air traffic (optional): when you turn on OGN data, the app downloads nearby aircraft positions from the Open Glider Network (OGN).</li>
+      <li>Connection settings: the hosts, ports, devices and options you enter, stored only on your device.</li>
+    </ul>
+    <p>The app has no user accounts and does not collect your name, email, contacts or any other personal profile.</p>
+
+    <h2>2. How it is used</h2>
+    <p>Location and traffic data are used only to build a live NMEA stream and send it to the outputs you turn on (TCP server/client, UDP, serial, Bluetooth, or Android mock location), for example to a flight navigation app such as XCSoar. Data goes only where you configure it to go.</p>
+
+    <h2>3. Data shared with third parties</h2>
+    <ul>
+      <li>Open Glider Network: when OGN data is on, the app sends your current approximate position and the chosen radius to OGN servers so they can return nearby traffic. OGN’s own terms apply to that service. If OGN data is off, nothing is sent to OGN.</li>
+      <li>Outputs you configure: NMEA data is sent to the hosts, devices or apps you choose. You control these destinations.</li>
+      <li>Debug sharing: debug text is shared only when you tap a “Share debug” button, and only to the app you pick.</li>
+    </ul>
+    <p>The app contains no advertising, no analytics and no tracking SDKs, and never sells data.</p>
+
+    <h2>4. Retention</h2>
+    <p>The app does not keep a history of your positions. Location and traffic data are processed in memory while the service runs and are discarded when it stops. Your settings stay on your device until you clear the app’s data or uninstall it.</p>
+
+    <h2>5. Permissions</h2>
+    <p>Location is used to read the phone’s GPS. Bluetooth and USB are used to connect to the GPS receivers and outputs you choose. Network access is used for OGN and the TCP/UDP inputs and outputs. You can revoke these at any time in Android settings.</p>
+
+    <h2>6. Children</h2>
+    <p>The app is not directed at children under 13.</p>
+
+    <h2>7. Changes</h2>
+    <p>Updates to this policy will be published at this address with a new effective date.</p>
+
+    <h2>8. Contact</h2>
+    <p>Sebastien Chaumontet – <span class="email-placeholder">CONTACT_EMAIL_TBD</span></p>
+  </main>
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-nav">
+        <a href="index.html">Home</a>
+        <a href="support.html">Support</a>
+      </div>
+      <p>© 2026 Sebastien Chaumontet</p>
+    </div>
+  </footer>
+</body>
+</html>

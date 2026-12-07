@@ -10,7 +10,6 @@
   --accent: #c9a227;
   --link: #1a5f8a;
   --link-hover: #0f3f5c;
-  --placeholder-bg: #fff3bf;
 }
 
 * {
@@ -152,18 +151,6 @@ li {
   background: #fff;
   margin: 1.25rem 0;
 }
-
-.email-placeholder {
-  display: inline-block;
-  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
-  font-weight: 700;
-  background: var(--placeholder-bg);
-  color: #111;
-  padding: 0.05em 0.4em;
-  border-radius: 4px;
-  border: 1px dashed #c9a227;
-}
-
 .links {
   display: flex;
   flex-wrap: wrap;

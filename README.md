@@ -5,6 +5,7 @@ Static GitHub Pages site for the nmeaMixer Android app (package `org.nmeamixer`)
 Live site: https://snip.github.io/nmeamixer-site/
 
 - [Home](https://snip.github.io/nmeamixer-site/)
+- [About](https://snip.github.io/nmeamixer-site/about.html)
 - [What’s new](https://snip.github.io/nmeamixer-site/whats-new.html)
 - [Privacy policy](https://snip.github.io/nmeamixer-site/privacy.html)
 - [Support](https://snip.github.io/nmeamixer-site/support.html)

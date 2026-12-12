@@ -168,6 +168,20 @@ li {
   margin: 0 0 0.35rem;
 }
 
+.store {
+  margin: 1.1rem 0 1.25rem;
+}
+
+.store a {
+  display: inline-block;
+  line-height: 0;
+}
+
+.store img {
+  height: 80px;
+  width: auto;
+}
+
 footer {
   border-top: 1px solid var(--line);
   padding: 1rem 1.25rem 1.4rem;

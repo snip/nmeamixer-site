@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About – nmeaMixer</title>
+  <meta name="description" content="What nmeaMixer does in version 0.0.12: it bridges GPS, FLARM, OGN and GDL 90 traffic into one stream for flight apps.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <a class="brand" href="index.html">nmeaMixer</a>
+      <nav aria-label="Site">
+        <a href="index.html">Home</a>
+        <a href="about.html" aria-current="page">About</a>
+        <a href="whats-new.html">What’s new</a>
+        <a href="privacy.html">Privacy policy</a>
+        <a href="support.html">Support</a>
+        <a href="https://play.google.com/store/apps/details?id=org.nmeamixer">Get it on Google Play</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <!-- Keep in sync with the current nmeaMixer release (last updated for v0.0.12) -->
+    <h1>About</h1>
+    <p class="lede">nmeaMixer is an Android app for pilots. It takes your position and nearby traffic from the sources you turn on, and sends them on as one stream so a flight app can show them together.</p>
+    <p class="meta">Version 0.0.12.</p>
+    <p class="flow">phone GPS, Bluetooth GPS, serial, TCP/UDP, OGN, GDL 90<br>
+    → nmeaMixer →<br>
+    flight apps (FLARM NMEA or GDL 90) and mock location</p>
+
+    <h2>Inputs</h2>
+    <p>One source supplies your own position. Traffic sources can all stay on together.</p>
+    <ul>
+      <li>The phone’s GPS.</li>
+      <li>A Bluetooth Low Energy (BLE) GPS, such as a PowerFLARM.</li>
+      <li>Serial NMEA, from a USB adapter or a built-in serial port.</li>
+      <li>NMEA or FLARM sentences over the network, on TCP or UDP. The phone can listen for them, or connect out to the other device.</li>
+      <li>OGN: nearby glider positions from the Open Glider Network, over the internet. The app needs a position so it knows where to look.</li>
+      <li>GDL 90: ADS-B traffic (positions broadcast by aircraft), for example from a SkyEcho 2 or a Stratux on Wi-Fi.</li>
+    </ul>
+
+    <h2>Outputs</h2>
+    <ul>
+      <li>FLARM NMEA over TCP, UDP, Bluetooth or serial, for flight apps such as XCSoar. SeeYou Navigator connects over Bluetooth. Each aircraft is a <code>$PFLAA</code> sentence. <code>$PFLAU</code> is the status, including a traffic alert.</li>
+      <li>GDL 90 to electronic flight bag apps such as SkyDemon, EasyVFR, Avare, Enroute and SDVFR.</li>
+      <li>Mock location, so another app can use a position that arrived over the network, or from a Bluetooth GPS, as the phone’s GPS.</li>
+    </ul>
+
+    <h2>Traffic</h2>
+    <ul>
+      <li>Repeated reports of the same OGN aircraft are sent once.</li>
+      <li>The GDL 90 output sends one target per aircraft. A FLARM report younger than 3 seconds is preferred over the same OGN aircraft, and the newer of that and an ADS-B report is the position sent.</li>
+      <li>The FLARM sentences still list the OGN aircraft and the FLARM-receiver aircraft side by side, unless an ADS-B report is competing for that aircraft. Then only one copy is sent.</li>
+      <li>If several sources report a traffic alert, the strongest alert (the highest alarm level) is the one sent on.</li>
+    </ul>
+
+    <h2>While you fly</h2>
+    <ul>
+      <li>After you tap Start, the app keeps running in the background for the flight. On Android 15 and later it keeps going past the six-hour cutoff that stops some background apps.</li>
+      <li>Each input and each output has its own settings page. Tap the row to open it.</li>
+      <li>Switches, the position source, and addresses and ports take effect while the app is still running.</li>
+    </ul>
+
+    <p class="disclaimer"><strong>nmeaMixer is not intended for use as a primary means of navigation.</strong> It is not a collision-avoidance system. Use appropriate certified or approved instruments for navigation and for avoiding other aircraft.</p>
+  </main>
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-nav">
+        <a href="index.html">Home</a>
+        <a href="whats-new.html">What’s new</a>
+        <a href="privacy.html">Privacy policy</a>
+        <a href="support.html">Support</a>
+        <a href="https://play.google.com/store/apps/details?id=org.nmeamixer">Get it on Google Play</a>
+      </div>
+      <p>© 2026 Sebastien Chaumontet</p>
+    </div>
+  </footer>
+</body>
+</html>

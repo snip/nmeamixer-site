@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>What’s new – nmeaMixer</title>
+  <meta name="description" content="What’s new in each nmeaMixer release: version, date, and changes for people who use the app.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <a class="brand" href="index.html">nmeaMixer</a>
+      <nav aria-label="Site">
+        <a href="index.html">Home</a>
+        <a href="whats-new.html" aria-current="page">What’s new</a>
+        <a href="privacy.html">Privacy policy</a>
+        <a href="support.html">Support</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <h1>What’s new</h1>
+    <p class="lede">Changes in each nmeaMixer release, newest first.</p>
+
+    <section class="release">
+      <h2>Version 0.0.12</h2>
+      <p class="meta">12 December 2026</p>
+      <ul>
+        <li>Each input and output opens on its own settings page</li>
+      </ul>
+    </section>
+
+    <section class="release">
+      <h2>Version 0.0.11</h2>
+      <p class="meta">11 December 2026</p>
+      <ul>
+        <li>Traffic no longer stops after about 6 hours in the background on Android 15 and later</li>
+      </ul>
+    </section>
+
+    <section class="release">
+      <h2>Version 0.0.10</h2>
+      <p class="meta">11 December 2026</p>
+      <ul>
+        <li>New GDL 90 input to receive ADS-B traffic from SkyEcho 2 or Stratux</li>
+      </ul>
+    </section>
+
+    <section class="release">
+      <h2>Version 0.0.9</h2>
+      <p class="meta">10 December 2026</p>
+      <ul>
+        <li>A GDL 90 output can send your position and nearby traffic to EFB apps over UDP</li>
+        <li>Each input and output is shown in its own card</li>
+        <li>For a destination on this phone, the status shows whether something is listening</li>
+      </ul>
+    </section>
+
+    <section class="release">
+      <h2>Version 0.0.8</h2>
+      <p class="meta">8 December 2026</p>
+      <ul>
+        <li>Internal improvements</li>
+      </ul>
+    </section>
+
+    <section class="release">
+      <h2>Version 0.0.7</h2>
+      <p class="meta">6 December 2026</p>
+      <ul>
+        <li>FLARM traffic received over TCP, UDP, Bluetooth, or serial is forwarded together with OGN traffic</li>
+        <li>The strongest traffic alert from those inputs is the one sent on</li>
+        <li>Each input shows how many aircraft it is receiving, and the alert level when there is one</li>
+        <li>The status card lists an input or output only while its switch is on</li>
+        <li>UDP output only sends, and no longer listens for a reply</li>
+        <li>Serial input status is labeled “Serial input”</li>
+      </ul>
+    </section>
+
+    <section class="release">
+      <h2>Version 0.0.6</h2>
+      <p class="meta">5 December 2026</p>
+      <ul>
+        <li>Internal improvements</li>
+      </ul>
+    </section>
+
+    <section class="release">
+      <h2>Version 0.0.5</h2>
+      <p class="meta">5 December 2026</p>
+      <ul>
+        <li>Settings are grouped into Inputs and Outputs</li>
+        <li>A new install starts with inputs and outputs off, except the position source, which starts on Auto</li>
+        <li>Tapping the notification opens the app without the startup screen</li>
+        <li>Start and Stop sit under the status card</li>
+        <li>Developer options appear only while mock location is on</li>
+      </ul>
+    </section>
+
+    <section class="release">
+      <h2>Version 0.0.4</h2>
+      <p class="meta">2 December 2026</p>
+      <ul>
+        <li>The name on the phone is Nmea Mixer</li>
+        <li>Serial input and serial output, each with its own switch</li>
+        <li>OGN traffic can be turned off</li>
+        <li>Network input and output can be a TCP server, a TCP client, or UDP</li>
+        <li>Position from the phone, serial, or Bluetooth is sent as soon as a new fix arrives</li>
+        <li>New notification icon</li>
+      </ul>
+    </section>
+
+    <section class="release">
+      <h2>Version 0.0.3</h2>
+      <p class="meta">1 December 2026</p>
+      <ul>
+        <li>The startup screen shows the app name and version. Tap to skip it.</li>
+      </ul>
+    </section>
+
+    <section class="release">
+      <h2>Version 0.0.2</h2>
+      <p class="meta">21 November 2026</p>
+      <ul>
+        <li>The app is renamed nmeaMixer, with a new launcher icon</li>
+        <li>Optional Bluetooth output that another app can connect to for NMEA</li>
+        <li>NMEA from XCSoar can be relayed on that Bluetooth output</li>
+        <li>Pressure altitude from the phone’s barometer</li>
+        <li>The status shows how often phone GPS fixes arrive, and no age until there is a fix in this session</li>
+        <li>One notification covers the bridge and Bluetooth</li>
+        <li>Other apps can use nmeaMixer’s position as the phone’s mock location</li>
+        <li>Optional Bluetooth GPS as a position source</li>
+        <li>OGN connections try each server address before waiting to retry</li>
+      </ul>
+    </section>
+
+    <section class="release">
+      <h2>Version 0.0.1</h2>
+      <p class="meta">18 October 2026</p>
+      <ul>
+        <li>First release: nearby OGN traffic is sent to XCSoar as FLARM sentences, using the phone’s GPS</li>
+        <li>Short setup notes sit under each part of the configuration screen</li>
+      </ul>
+    </section>
+  </main>
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-nav">
+        <a href="index.html">Home</a>
+        <a href="privacy.html">Privacy policy</a>
+        <a href="support.html">Support</a>
+      </div>
+      <p>© 2026 Sebastien Chaumontet</p>
+    </div>
+  </footer>
+</body>
+</html>

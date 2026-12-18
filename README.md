@@ -2,13 +2,13 @@
 
 Static GitHub Pages site for the nmeaMixer Android app (package `org.nmeamixer`), used for the Google Play listing’s required public links.
 
-Live site: https://snip.github.io/nmeamixer-site/
+Live site: https://nmeamixer.dev4c.fr/
 
-- [Home](https://snip.github.io/nmeamixer-site/)
-- [About](https://snip.github.io/nmeamixer-site/about.html)
-- [What’s new](https://snip.github.io/nmeamixer-site/whats-new.html)
-- [Privacy policy](https://snip.github.io/nmeamixer-site/privacy.html)
-- [Support](https://snip.github.io/nmeamixer-site/support.html)
+- [Home](https://nmeamixer.dev4c.fr/)
+- [About](https://nmeamixer.dev4c.fr/about.html)
+- [What’s new](https://nmeamixer.dev4c.fr/whats-new.html)
+- [Privacy policy](https://nmeamixer.dev4c.fr/privacy.html)
+- [Support](https://nmeamixer.dev4c.fr/support.html)
 
 [Get it on Google Play](https://play.google.com/store/apps/details?id=org.nmeamixer).
 

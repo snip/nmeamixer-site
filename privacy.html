@@ -23,20 +23,20 @@
   </header>
   <main>
     <h1>nmeaMixer privacy policy</h1>
-    <p class="meta">Effective date: 16 December 2026</p>
+    <p class="meta">Effective date: 18 December 2026</p>
 
     <p>nmeaMixer (“the app”) is developed by Sébastien Chaumontet. This policy explains what data the app handles and why.</p>
 
     <h2>1. Data the app uses</h2>
     <ul>
-      <li>Location: position, altitude, speed and heading, read from the phone’s GPS (including, when you turn on native NMEA, the NMEA sentences produced by the phone’s GNSS chip) or from a source you configure (a Bluetooth BLE GPS, a paired Bluetooth SPP device, USB/UART serial, or NMEA received over TCP/UDP).</li>
+      <li>Location: position, altitude, speed and heading, read from the device’s internal GPS (when the Internal GPS input is enabled, including, when you turn on native NMEA, the NMEA sentences produced by the device’s GNSS chip) or from another source you configure (a Bluetooth BLE GPS, a paired Bluetooth SPP device, USB/UART serial, GDL 90, or NMEA received over TCP/UDP).</li>
       <li>Air traffic (optional): when you turn on OGN data, the app downloads nearby aircraft positions from the Open Glider Network (OGN). When you turn on the GDL 90 input, the app also receives ADS-B traffic sent over Wi-Fi by a receiver such as a SkyEcho 2 or a Stratux.</li>
       <li>Connection settings: the hosts, ports, devices and options you enter, stored only on your device.</li>
     </ul>
     <p>The app has no user accounts and does not collect your name, email, contacts or any other personal profile.</p>
 
     <h2>2. How it is used</h2>
-    <p>Location and traffic data are used only to build a live NMEA or GDL 90 stream and send it to the outputs you turn on (TCP server/client, UDP, GDL 90, serial, Bluetooth BLE, Bluetooth SPP, or Android mock location), for example to a flight navigation app such as XCSoar. Data goes only where you configure it to go.</p>
+    <p>Location and traffic data are used only to build a live NMEA or GDL 90 stream and send it to the outputs you turn on (TCP server/client, UDP, GDL 90, serial, Bluetooth BLE, Bluetooth SPP, or Android mock location), for example to a flight navigation app such as XCSoar, SeeYou Navigator or SkyDemon. Data goes only where you configure it to go.</p>
 
     <h2>3. Data shared with third parties</h2>
     <ul>
@@ -50,7 +50,7 @@
     <p>The app does not keep a history of your positions. Location and traffic data are processed in memory while the service runs and are discarded when it stops. Raw data is recorded only while a raw-data view is open, in a small in-memory buffer, and is never written to storage. Your settings stay on your device until you clear the app’s data or uninstall it.</p>
 
     <h2>5. Permissions</h2>
-    <p>Location is used to read the phone’s GPS. If you turn on <strong>Start at boot</strong> and the localization source is Auto or Phone GPS, the app also asks for background location (“Allow all the time”). It uses it only so the phone GPS can run after a restart of the phone, when the app starts with no screen open. In that case too, location is read only while the app is running and still never leaves the device except through the outputs you configure and, when OGN data is on, the approximate position sent to OGN (see section 3). Bluetooth and USB are used to connect to the GPS receivers and outputs you choose. Network access is used for OGN, the TCP/UDP inputs and outputs, and the GDL 90 input and output. You can revoke these at any time in Android settings.</p>
+    <p>Location is used to read the device’s internal GPS when the Internal GPS input is enabled. If you turn on <strong>Start at boot</strong> while <strong>Internal GPS</strong> is enabled, the app also asks for background location (“Allow all the time”). It uses it only so Internal GPS can run after a restart of the device, when the app starts with no screen open. In that case too, location is read only while the app is running and still never leaves the device except through the outputs you configure and, when OGN data is on, the approximate position sent to OGN (see section 3). Bluetooth and USB are used to connect to the GPS receivers and outputs you choose. Network access is used for OGN, the TCP/UDP inputs and outputs, and the GDL 90 input and output. You can revoke these at any time in Android settings.</p>
 
     <h2>6. Children</h2>
     <p>The app is not directed at children under 13.</p>

@@ -26,6 +26,16 @@
     <p class="lede">Changes in each nmeaMixer release, newest first.</p>
 
     <section class="release">
+      <h2>Version 0.0.17</h2>
+      <p class="meta">19 December 2026</p>
+      <ul>
+        <li>Live activity LED on every input and output row: green flashes for general data (GPS, vario, status), cyan-blue flashes when aircraft traffic passes through, and off when idle</li>
+        <li>Traffic (<code>$PFLAA</code>, OGN beacons and GDL 90), vario/sensor NMEA sentences, and incoming <code>$PFLAU</code> traffic alerts now forward immediately on arrival to all enabled outputs instead of waiting for a 1-second batch, while ownship position stays priority-arbitrated</li>
+        <li>Phone barometer pressure altitude (<code>$PGRMZ</code>) now emits immediately while Internal GPS is active and automatically yields when a higher-priority enabled input is already sending <code>$PGRMZ</code></li>
+      </ul>
+    </section>
+
+    <section class="release">
       <h2>Version 0.0.16</h2>
       <p class="meta">18 December 2026</p>
       <ul>

@@ -220,6 +220,7 @@ li {
 }
 
 .flow {
+  margin-inline: 0;
   margin: 0 0 1.25rem;
   padding: 0.85rem 1rem;
   background: var(--card);
@@ -255,4 +256,10 @@ nav {
 
 nav a {
   line-height: 1.2;
+}
+
+.flow-diagram {
+  display: block;
+  width: 100%;
+  height: auto;
 }

@@ -1,6 +1,6 @@
-# nmeaMixer public site
+# Nmea Mixer public site
 
-Static GitHub Pages site for the nmeaMixer Android app (package `org.nmeamixer`), used for the Google Play listing’s required public links.
+Static GitHub Pages site for the Nmea Mixer Android app (package `org.nmeamixer`), used for the Google Play listing’s required public links.
 
 Live site: https://nmeamixer.dev4c.fr/
 

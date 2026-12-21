@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>About – nmeaMixer</title>
-  <meta name="description" content="What nmeaMixer does in version 0.0.20: it bridges GPS, FLARM, OGN, GDL 90 and dump1090 traffic into one stream for flight apps.">
+  <meta name="description" content="What nmeaMixer does in version 0.0.21: it bridges GPS, FLARM, OGN, GDL 90 and dump1090 traffic into one stream for flight apps.">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -22,10 +22,10 @@
     </div>
   </header>
   <main>
-    <!-- Keep in sync with the current nmeaMixer release (last updated for v0.0.20) -->
+    <!-- Keep in sync with the current nmeaMixer release (last updated for v0.0.21) -->
     <h1>About</h1>
     <p class="lede">nmeaMixer is an Android app for pilots. It takes your position and nearby traffic from the sources you turn on, and sends them on as one stream so a flight app can show them together.</p>
-    <p class="meta">Version 0.0.20.</p>
+    <p class="meta">Version 0.0.21.</p>
     <p class="flow">Internal GPS, Bluetooth BLE GPS, Bluetooth SPP, serial, TCP/UDP, OGN, GDL 90, dump1090<br>
     → nmeaMixer →<br>
     flight apps (FLARM NMEA, GDL 90 or dump1090) and mock location</p>
@@ -44,11 +44,11 @@
     </ul>
 
     <h2>Outputs</h2>
-    <p>Every output type supports multiple named instances—for example, several TCP/UDP destinations or separate GDL 90 outputs with their own settings.</p>
+    <p>Every output type supports multiple named instances—for example, several TCP/UDP destinations or separate GDL 90 outputs with their own settings (such as one unicast instance and one LAN broadcast instance).</p>
     <ul>
-      <li>FLARM NMEA over TCP, UDP, Bluetooth BLE or serial, for flight apps such as XCSoar. SeeYou Navigator connects over Bluetooth BLE. Each aircraft is a <code>$PFLAA</code> sentence. <code>$PFLAU</code> is the status, including a traffic alert.</li>
+      <li>FLARM NMEA over TCP, UDP (unicast to one host or LAN broadcast on Wi-Fi), Bluetooth BLE or serial, for flight apps such as XCSoar. SeeYou Navigator connects over Bluetooth BLE. Each aircraft is a <code>$PFLAA</code> sentence. <code>$PFLAU</code> is the status, including a traffic alert.</li>
       <li>Bluetooth SPP: the phone offers a classic Bluetooth serial connection. XCSoar on another device, an Oudie or a Kobo pairs with the phone and connects to it to receive the same NMEA stream. Several devices can connect at once.</li>
-      <li>GDL 90 to electronic flight bag apps such as SkyDemon, EasyVFR, Avare, Enroute and SDVFR.</li>
+      <li>GDL 90 (unicast to one host or LAN broadcast on Wi-Fi) to electronic flight bag apps such as SkyDemon, EasyVFR, Avare, Enroute and SDVFR.</li>
       <li>dump1090: sends mixed traffic out in SBS-1, Beast, Raw AVR or HTTP <code>aircraft.json</code> format, for tools such as readsb, tar1090 or Virtual Radar Server.</li>
       <li>Mock location, so another app can use a position that arrived over the network, or from a Bluetooth GPS, as the phone’s GPS.</li>
     </ul>

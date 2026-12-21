@@ -26,6 +26,15 @@
     <p class="lede">Changes in each nmeaMixer release, newest first.</p>
 
     <section class="release">
+      <h2>Version 0.0.21</h2>
+      <p class="meta">21 December 2026</p>
+      <ul>
+        <li>UDP output can now send to the Wi-Fi LAN broadcast address on its configured port, with automatic self-loopback filtering and a warning if a UDP input listens on the same port</li>
+        <li>Both UDP and GDL 90 output instances now choose between <strong>Unicast</strong> (host and port) and <strong>LAN broadcast</strong> (port only), with each mode’s fields shown directly under its choice; add another instance to send to both or to multiple hosts (existing combined setups split automatically on load)</li>
+      </ul>
+    </section>
+
+    <section class="release">
       <h2>Version 0.0.20</h2>
       <p class="meta">21 December 2026</p>
       <ul>

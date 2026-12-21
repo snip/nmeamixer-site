@@ -5,12 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Nmea Mixer</title>
   <meta name="description" content="Nmea Mixer is an Android app that bridges GPS, FLARM, OGN, GDL 90 and dump1090 ADS-B traffic to XCSoar, SeeYou Navigator, EFB apps such as SkyDemon, and other flight software.">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <header>
     <div class="header-inner">
-      <a class="brand" href="index.html">Nmea Mixer</a>
+      <a class="brand" href="index.html"><img class="brand-logo" src="icon-192.png" width="32" height="32" alt="">Nmea Mixer</a>
       <nav aria-label="Site">
         <a href="index.html" aria-current="page">Home</a>
         <a href="about.html">About</a>
@@ -22,7 +25,10 @@
     </div>
   </header>
   <main>
-    <h1>Nmea Mixer</h1>
+    <div class="hero">
+      <img class="hero-logo" src="icon-512.png" width="88" height="88" alt="Nmea Mixer app icon">
+      <h1>Nmea Mixer</h1>
+    </div>
     <p class="lede">An Android app that bridges GPS, FLARM, OGN, GDL 90 and dump1090 ADS-B traffic from Internal GPS, Bluetooth (BLE), Bluetooth SPP, serial, TCP/UDP, GDL 90 and dump1090 inputs to XCSoar, SeeYou Navigator, EFB apps such as SkyDemon, and other flight software, as NMEA <code>$PFLAA</code> and <code>$PFLAU</code> sentences, GDL 90, or dump1090 streams (SBS-1, Beast, Raw AVR and <code>aircraft.json</code> over HTTP). Every input and output type except Internal GPS supports multiple named instances, each with its own live status, activity LED and raw-data view. It can pass on the device’s native GNSS NMEA, forwards traffic, vario/sensor sentences and pressure altitude immediately, and lets you prioritize position inputs by order.</p>
     <p class="disclaimer"><strong>Nmea Mixer is not intended for use as a primary means of navigation.</strong></p>
     <p class="store"><a href="https://play.google.com/store/apps/details?id=org.nmeamixer"><img src="google-play-badge.png" width="207" height="80" alt="Get it on Google Play"></a></p>

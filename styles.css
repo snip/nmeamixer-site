@@ -102,7 +102,7 @@ main,
   height: 88px;
   border-radius: 22%;
   flex: none;
-  box-shadow: 0 2px 8px rgba(11, 26, 57, 0.25);
+  box-shadow: 0 2px 8px rgba(15, 39, 68, 0.25);
 }
 
 @media (max-width: 30rem) {

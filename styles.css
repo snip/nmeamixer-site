@@ -75,13 +75,14 @@ main,
 .brand {
   display: inline-flex;
   align-items: center;
+  line-height: 1;
   gap: 0.5rem;
 }
 
 .brand-logo {
-  width: 32px;
-  height: 32px;
-  border-radius: 22%;
+  display: block;
+  width: 36px;
+  height: 36px;
   flex: none;
 }
 
@@ -244,4 +245,14 @@ footer {
   flex-wrap: wrap;
   gap: 0.6rem 1rem;
   margin-bottom: 0.35rem;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+nav a {
+  line-height: 1.2;
 }

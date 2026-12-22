@@ -29,6 +29,15 @@
     <p class="lede">Changes in each Nmea Mixer release, newest first.</p>
 
     <section class="release">
+      <h2>Version 0.0.25</h2>
+      <p class="meta">22 December 2026</p>
+      <ul>
+        <li>Added a Local OGN receiver input that acts as a small APRS server on the local network (default port <code>14580</code>, listening on all IPv4 interfaces) for <code>ogn-decode</code></li>
+        <li>Accepts up to 4 concurrent receivers on a single listening port, works offline with no upstream relay, and forwards incoming aircraft traffic to every active output with its own activity LED and raw-data view</li>
+      </ul>
+    </section>
+
+    <section class="release">
       <h2>Version 0.0.24</h2>
       <p class="meta">22 December 2026</p>
       <ul>

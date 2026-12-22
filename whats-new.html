@@ -29,6 +29,16 @@
     <p class="lede">Changes in each Nmea Mixer release, newest first.</p>
 
     <section class="release">
+      <h2>Version 0.0.23</h2>
+      <p class="meta">22 December 2026</p>
+      <ul>
+        <li>GDL 90 and dump1090 outputs now resolve traffic IDs to aircraft registration (or contest number when registration is blank) via the public OGN Devices Database whenever a live flight callsign is missing</li>
+        <li>The OGN Devices Database CSV is downloaded automatically when any GDL 90 or dump1090 output is enabled, refreshed every 24 hours, and cached on the device for offline use</li>
+        <li>Raw Data decoded views now display aircraft registration, contest number and model when present in the loaded cache</li>
+      </ul>
+    </section>
+
+    <section class="release">
       <h2>Version 0.0.22</h2>
       <p class="meta">22 December 2026</p>
       <ul>

@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>About – Nmea Mixer</title>
-  <meta name="description" content="What Nmea Mixer does in version 0.0.21: it bridges GPS, FLARM, OGN, GDL 90 and dump1090 traffic into one stream for flight apps.">
+  <meta name="description" content="What Nmea Mixer does in version 0.0.22: it bridges GPS, FLARM, OGN, GDL 90 and dump1090 traffic into one stream for flight apps.">
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
   <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -25,10 +25,10 @@
     </div>
   </header>
   <main>
-    <!-- Keep in sync with the current Nmea Mixer release (last updated for v0.0.21) -->
+    <!-- Keep in sync with the current Nmea Mixer release (last updated for v0.0.22) -->
     <h1>About</h1>
     <p class="lede">Nmea Mixer is an Android app for pilots. It takes your position and nearby traffic from the sources you turn on, and sends them on as one stream so a flight app can show them together.</p>
-    <p class="meta">Version 0.0.21.</p>
+    <p class="meta">Version 0.0.22.</p>
     <figure class="flow">
 <svg class="flow-diagram" viewBox="0 0 640 434" role="img" aria-label="Nmea Mixer flow: inputs (Internal GPS, Bluetooth BLE, Bluetooth SPP, serial NMEA, TCP/UDP, OGN, GDL 90, dump1090) feed Nmea Mixer, which sends one stream to outputs: TCP server or client, UDP, Bluetooth BLE, Bluetooth SPP, serial, GDL 90 for EFB apps such as SkyDemon, dump1090, and mock location." font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
 <defs><marker id="fa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c9a227"/></marker></defs>
@@ -90,6 +90,8 @@
       <li>Bluetooth SPP: the phone offers a classic Bluetooth serial connection. XCSoar on another device, an Oudie or a Kobo pairs with the phone and connects to it to receive the same NMEA stream. Several devices can connect at once.</li>
       <li>GDL 90 (unicast to one host or LAN broadcast on Wi-Fi) to electronic flight bag apps such as SkyDemon, EasyVFR, Avare, Enroute and SDVFR.</li>
       <li>dump1090: sends mixed traffic out in SBS-1, Beast, Raw AVR or HTTP <code>aircraft.json</code> format, for tools such as readsb, tar1090 or Virtual Radar Server.</li>
+      <li>TCP server and dump1090 outputs listen on every network interface of the phone; you only set the listen port.</li>
+      <li>Reverse data flow: lines sent back by a navigation app on a TCP, Bluetooth or serial output, such as an XCSoar task declaration, are forwarded to the connected input devices. The activity LED flashes yellow for this reverse traffic.</li>
       <li>Mock location, so another app can use a position that arrived over the network, or from a Bluetooth GPS, as the phone’s GPS.</li>
     </ul>
 

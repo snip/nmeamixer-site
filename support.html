@@ -29,6 +29,7 @@
     <p>If you need help with Nmea Mixer, contact Sébastien Chaumontet at <a href="mailto:nmeamixer@dev4c.fr">nmeamixer@dev4c.fr</a>.</p>
     <p>Please include the app version, your Android version, and a short description of the problem. If it will help, open the raw-data view for the input or output instance concerned, then copy or share the relevant part of the log with your email.</p>
     <p class="disclaimer"><strong>Nmea Mixer is not intended for use as a primary means of navigation.</strong> It is a bridge for GPS, FLARM, OGN, GDL 90 and dump1090 ADS-B traffic between the sources and flight software you configure, sent as NMEA <code>$PFLAA</code>/<code>$PFLAU</code> sentences, GDL 90 or dump1090 streams. Always use appropriate certified or approved instruments for navigation and collision avoidance.</p>
+    <p>Tip (version 0.0.22): TCP server and dump1090 outputs listen on every network interface, so connect your app to the phone’s Wi-Fi or hotspot address and the configured port. If commands from your navigation app should reach a device, check that the device is connected on an input; the output’s activity LED flashes yellow when reverse traffic passes.</p>
     <p class="meta">Android app, package <code>org.nmeamixer</code>.</p>
   </main>
   <footer>

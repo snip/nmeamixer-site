@@ -26,7 +26,7 @@
   </header>
   <main>
     <h1>Nmea Mixer privacy policy</h1>
-    <p class="meta">Effective date: 22 December 2026</p>
+    <p class="meta">Effective date: 23 December 2026</p>
 
     <p>Nmea Mixer (“the app”) is developed by Sébastien Chaumontet. This policy explains what data the app handles and why.</p>
 
@@ -44,7 +44,7 @@
     <h2>3. Data shared with third parties</h2>
     <ul>
       <li>Open Glider Network: when OGN data is on, the app sends your current approximate position and the chosen radius to OGN servers so they can return nearby traffic. OGN’s own terms apply to that service. If OGN data is off, nothing is sent to OGN.</li>
-      <li>OGN Devices Database: when any GDL 90 or dump1090 output is enabled, the app periodically downloads the public OGN Devices Database CSV from <code>ddb.glidernet.org</code> (at most once every 24 hours) and caches it in the app’s internal storage so aircraft IDs can be resolved to registrations offline. No personal data or location is sent in that request.</li>
+      <li>OGN Devices Database: when the app or its bridge service starts, it downloads the public OGN Devices Database CSV from <code>ddb.glidernet.org</code> (refreshed at most once every 24 hours) and caches it in the app’s internal storage so aircraft IDs can be resolved to registrations offline, regardless of which inputs or outputs are enabled. No personal data or location is sent in that request.</li>
       <li>Outputs you configure: NMEA, GDL 90 and dump1090 data are sent to the hosts, devices or apps you choose. You control these destinations. Commands that a navigation app sends back on an output are forwarded only to the input devices you have connected.</li>
       <li>Raw data: the raw-data views show the data passing through each input and output. Nothing in them leaves the device unless you select, copy or share it yourself.</li>
     </ul>
@@ -54,7 +54,7 @@
     <p>The app does not keep a history of your positions. Location and traffic data are processed in memory while the service runs and are discarded when it stops. Raw data is recorded only while a raw-data view is open, in a small in-memory buffer, and is never written to storage. Your settings and any cached OGN Devices Database copy stay on your device until you clear the app’s data or uninstall it.</p>
 
     <h2>5. Permissions</h2>
-    <p>Location is used to read the device’s internal GPS when the Internal GPS input is enabled. If you turn on <strong>Start at boot</strong> while <strong>Internal GPS</strong> is enabled, the app also asks for background location (“Allow all the time”). It uses it only so Internal GPS can run after a restart of the device, when the app starts with no screen open. In that case too, location is read only while the app is running and still never leaves the device except through the outputs you configure and, when OGN data is on, the approximate position sent to OGN (see section 3). Bluetooth and USB are used to connect to the GPS receivers and outputs you choose. Network access is used for OGN, the TCP/UDP inputs and outputs, the GDL 90 input and output, and the dump1090 inputs and outputs. You can revoke these at any time in Android settings.</p>
+    <p>Location is used to read the device’s internal GPS when the Internal GPS input is enabled. If you turn on <strong>Start at boot</strong> while <strong>Internal GPS</strong> is enabled, the app also asks for background location (“Allow all the time”). It uses it only so Internal GPS can run after a restart of the device, when the app starts with no screen open. In that case too, location is read only while the app is running and still never leaves the device except through the outputs you configure and, when OGN data is on, the approximate position sent to OGN (see section 3). Bluetooth and USB are used to connect to the GPS receivers and outputs you choose. Network access is used for OGN, the OGN Devices Database download, Local OGN receiver, the TCP/UDP inputs and outputs, the GDL 90 input and output, and the dump1090 inputs and outputs. You can revoke these at any time in Android settings.</p>
 
     <h2>6. Children</h2>
     <p>The app is not directed at children under 13.</p>

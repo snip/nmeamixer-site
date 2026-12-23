@@ -29,6 +29,18 @@
     <p class="lede">Changes in each Nmea Mixer release, newest first.</p>
 
     <section class="release">
+      <h2>Version 0.0.26</h2>
+      <p class="meta">23 December 2026</p>
+      <ul>
+        <li>Raw Data views now decode FLARM NMEA, GPS NMEA, OGN APRS, GDL 90 and dump1090 lines on the fly in teal alongside the original raw text, with a remembered Decode on/off toggle</li>
+        <li>Compact Raw Data top bar puts pause, a collapsible filter, decode toggle, clear, copy and share out of the way so the log fills almost the whole screen</li>
+        <li>Raw Data now keeps a larger in-memory history buffer (up to 768 KB per open view) so filtering busy feeds such as GDL 90 shows many more matching lines</li>
+        <li>Changing the OGN input range now sends the live <code>#filter</code> update immediately without waiting for the next incoming line</li>
+        <li>The OGN Devices Database now downloads automatically when the app or bridge service starts, even when no input or output is enabled, and open Raw Data views pick up aircraft details as soon as the cache loads</li>
+      </ul>
+    </section>
+
+    <section class="release">
       <h2>Version 0.0.25</h2>
       <p class="meta">22 December 2026</p>
       <ul>

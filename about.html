@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>About – Nmea Mixer</title>
-  <meta name="description" content="What Nmea Mixer does in version 0.0.26: it bridges GPS, FLARM, OGN, GDL 90 and dump1090 traffic into one stream for flight apps.">
+  <meta name="description" content="What Nmea Mixer does in version 0.0.27: it bridges GPS, FLARM, OGN, GDL 90 and dump1090 traffic into one stream for flight apps, and can push your own aircraft position to the Open Glider Network.">
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
   <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -25,12 +25,12 @@
     </div>
   </header>
   <main>
-    <!-- Keep in sync with the current Nmea Mixer release (last updated for v0.0.26) -->
+    <!-- Keep in sync with the current Nmea Mixer release (last updated for v0.0.27) -->
     <h1>About</h1>
-    <p class="lede">Nmea Mixer is an Android app for pilots. It takes your position and nearby traffic from the sources you turn on, and sends them on as one stream so a flight app can show them together.</p>
-    <p class="meta">Version 0.0.26.</p>
+    <p class="lede">Nmea Mixer is an Android app for pilots. It takes your position and nearby traffic from the sources you turn on, and sends them on as one stream so a flight app can show them together. When you enable Push to OGN, it can also send your own aircraft position to the Open Glider Network.</p>
+    <p class="meta">Version 0.0.27.</p>
     <figure class="flow">
-<svg class="flow-diagram" viewBox="0 0 640 484" role="img" aria-label="Nmea Mixer flow: inputs (Internal GPS, Bluetooth BLE, Bluetooth SPP, serial NMEA, TCP/UDP, OGN, Local OGN receiver, GDL 90, dump1090) feed Nmea Mixer, which sends one stream to outputs: TCP server or client, UDP, Bluetooth BLE, Bluetooth SPP, serial, GDL 90 for EFB apps such as SkyDemon, dump1090, and mock location." font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+<svg class="flow-diagram" viewBox="0 0 640 484" role="img" aria-label="Nmea Mixer flow: inputs (Internal GPS, Bluetooth BLE, Bluetooth SPP, serial NMEA, TCP/UDP, OGN, Local OGN receiver, GDL 90, dump1090) feed Nmea Mixer, which sends one stream to outputs: TCP server or client, UDP, Bluetooth BLE, Bluetooth SPP, serial, GDL 90 for EFB apps such as SkyDemon, dump1090, Push to OGN, and mock location." font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
 <defs><marker id="fa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c9a227"/></marker></defs>
 <text x="100" y="20" text-anchor="middle" font-size="12" font-weight="700" fill="#5a6573" letter-spacing="1.5">INPUTS</text>
 <text x="525" y="20" text-anchor="middle" font-size="12" font-weight="700" fill="#5a6573" letter-spacing="1.5">OUTPUTS</text>
@@ -66,8 +66,10 @@
 <path d="M372 231C395 231 390 305 418 305" fill="none" stroke="#c9a227" stroke-width="1.5" marker-end="url(#fa)"/>
 <rect x="420" y="334" width="210" height="42" rx="8" fill="#fff" stroke="#d9d3c7"/><text x="525" y="352" text-anchor="middle" font-size="14" font-weight="600" fill="#0f2744">dump1090</text><text x="525" y="368" text-anchor="middle" font-size="11.5" fill="#5a6573">readsb, tar1090, VRS</text>
 <path d="M372 231C395 231 390 355 418 355" fill="none" stroke="#c9a227" stroke-width="1.5" marker-end="url(#fa)"/>
-<rect x="420" y="384" width="210" height="42" rx="8" fill="#fff" stroke="#d9d3c7"/><text x="525" y="402" text-anchor="middle" font-size="14" font-weight="600" fill="#0f2744">Mock location</text><text x="525" y="418" text-anchor="middle" font-size="11.5" fill="#5a6573">Phone GPS for other apps</text>
+<rect x="420" y="384" width="210" height="42" rx="8" fill="#fff" stroke="#d9d3c7"/><text x="525" y="402" text-anchor="middle" font-size="14" font-weight="600" fill="#0f2744">Push to OGN</text><text x="525" y="418" text-anchor="middle" font-size="11.5" fill="#5a6573">Own aircraft to OGN</text>
 <path d="M372 231C395 231 390 405 418 405" fill="none" stroke="#c9a227" stroke-width="1.5" marker-end="url(#fa)"/>
+<rect x="420" y="434" width="210" height="42" rx="8" fill="#fff" stroke="#d9d3c7"/><text x="525" y="452" text-anchor="middle" font-size="14" font-weight="600" fill="#0f2744">Mock location</text><text x="525" y="468" text-anchor="middle" font-size="11.5" fill="#5a6573">Phone GPS for other apps</text>
+<path d="M372 231C395 231 390 455 418 455" fill="none" stroke="#c9a227" stroke-width="1.5" marker-end="url(#fa)"/>
 <rect x="250" y="181" width="122" height="100" rx="14" fill="#0f2744"/><image href="logo-mark.png" x="293" y="193" width="36" height="36"/><text x="311" y="253" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">Nmea Mixer</text><text x="311" y="270" text-anchor="middle" font-size="11" fill="#c9a227">one mixed stream</text>
 </svg>
 </figure>
@@ -87,23 +89,28 @@
     </ul>
 
     <h2>Outputs</h2>
-    <p>Every output type supports multiple named instances—for example, several TCP/UDP destinations or separate GDL 90 outputs with their own settings (such as one unicast instance and one LAN broadcast instance).</p>
+    <p>Every output type supports multiple named instances—for example, several TCP/UDP destinations or separate GDL 90 outputs with their own settings (such as one unicast instance and one LAN broadcast instance). Push to OGN is off by default.</p>
     <ul>
       <li>FLARM NMEA over TCP, UDP (unicast to one host or LAN broadcast on Wi-Fi), Bluetooth BLE or serial, for flight apps such as XCSoar. SeeYou Navigator connects over Bluetooth BLE. Each aircraft is a <code>$PFLAA</code> sentence. <code>$PFLAU</code> is the status, including a traffic alert.</li>
       <li>Bluetooth SPP: the phone offers a classic Bluetooth serial connection. XCSoar on another device, an Oudie or a Kobo pairs with the phone and connects to it to receive the same NMEA stream. Several devices can connect at once.</li>
-      <li>GDL 90 (unicast to one host or LAN broadcast on Wi-Fi) to electronic flight bag apps such as SkyDemon, EasyVFR, Avare, Enroute and SDVFR.</li>
+      <li>GDL 90 (unicast to one host or LAN broadcast on Wi-Fi) to electronic flight bag apps such as SkyDemon, EasyVFR, Avare, Enroute and SDVFR. Ownship reports use the identity stored on the <strong>My aircraft</strong> page.</li>
       <li>dump1090: sends mixed traffic out in SBS-1, Beast, Raw AVR or HTTP <code>aircraft.json</code> format, for tools such as readsb, tar1090 or Virtual Radar Server.</li>
+      <li><strong>Push to OGN</strong> (off by default): sends your aircraft’s own valid GPS position to the Open Glider Network with an adaptive interval (about every minute while stationary, every 20 s on a steady track, and down to 1 s during turns, speed changes, or sharp vertical-speed changes). Under <strong>Advanced</strong>, it reuses an enabled OGN input connection by default or opens an independent TCP connection, and can optionally include registration, contest number and aircraft model even when they already match the OGN Devices Database. For real flying aircraft only.</li>
       <li>TCP server and dump1090 outputs listen on every network interface of the phone; you only set the listen port.</li>
       <li>Reverse data flow: lines sent back by a navigation app on a TCP, Bluetooth or serial output, such as an XCSoar task declaration, are forwarded to the connected input devices. The activity LED flashes yellow for this reverse traffic.</li>
       <li>Mock location, so another app can use a position that arrived over the network, or from a Bluetooth GPS, as the phone’s GPS.</li>
     </ul>
+
+    <h2>My aircraft</h2>
+    <p>The main screen <code>⋮</code> menu opens a shared <strong>My aircraft</strong> page. It stores your device ID, address type (FLARM, ICAO, OGN or Random), aircraft type, callsign/registration, contest number, aircraft model and optional extra own IDs to filter. Push to OGN, GDL 90 ownship reports and traffic filtering use these values live. The page looks up the OGN Devices Database and can pre-fill matching aircraft details.</p>
 
     <h2>Traffic</h2>
     <ul>
       <li>Incoming traffic reports (<code>$PFLAA</code>, OGN beacons, GDL 90 and dump1090 traffic) are forwarded immediately on arrival to all enabled outputs instead of waiting for a 1-second batch, while merged <code>$PFLAU</code> status keeps its 1 Hz heartbeat (and also fires immediately on an incoming traffic alert).</li>
       <li>Repeated reports of the same OGN aircraft are sent once.</li>
       <li>ADS-B traffic received from OGN shows the flight callsign (for example AFR57GB), instead of the hex address, when the beacon carries one. The callsign is kept if a later beacon leaves it out.</li>
-      <li>Nmea Mixer automatically downloads and caches the public OGN Devices Database on app or service start (refreshed every 24 hours) so GDL 90 and dump1090 outputs label traffic without a live flight callsign with its aircraft registration (or contest number when registration is blank) and Raw Data views can show aircraft details.</li>
+      <li>Nmea Mixer automatically downloads and caches the public OGN Devices Database on app or service start (refreshed every 24 hours) so GDL 90 and dump1090 outputs label traffic without a live flight callsign with its aircraft registration (or contest number when registration is blank) and Raw Data views can show aircraft details. <strong>Refresh OGN DDB</strong> in the main screen <code>⋮</code> menu forces a fresh download.</li>
+      <li>Traffic filtering uses the device ID and any extra own IDs stored on the <strong>My aircraft</strong> page, so your own aircraft is not treated as nearby traffic.</li>
       <li>The GDL 90 output sends one target per aircraft. A FLARM report younger than 3 seconds is preferred over the same OGN aircraft, and the newer of that and an ADS-B report is the position sent.</li>
       <li>The FLARM sentences still list the OGN aircraft and the FLARM-receiver aircraft side by side, unless an ADS-B report is competing for that aircraft. Then only one copy is sent.</li>
       <li>If several sources report a traffic alert, the strongest alert (the highest alarm level) is the one sent on.</li>
@@ -114,17 +121,19 @@
       <li><strong>Start at boot</strong>, in the General block under Outputs on the main screen, is off by default. When it is on, Nmea Mixer starts by itself after the phone restarts and has been unlocked, with every input and output you turned on, including Internal GPS and the Bluetooth BLE output. Only the notification shows; no screen opens. If Internal GPS is enabled, it needs location set to “Allow all the time” to work after a restart. Without it, everything else still starts.</li>
       <li>After you tap Start, the app keeps running in the background for the flight. On Android 15 and later it keeps going past the six-hour cutoff that stops some background apps.</li>
       <li>Each input and each output row shows a live activity LED tucked beside its arrow: green flashes for general data (GPS, vario, status), cyan-blue flashes when aircraft traffic passes through, yellow flashes for reverse traffic from navigation apps, red flashes on the receiving input and forwarding outputs when an alert sentence is forwarded from an input to an output, and off when idle.</li>
-      <li>The main screen stays one row per input or output type. Tap a row to open its page, manage its instances (add, rename, reorder, duplicate, enable or remove), and inspect each instance’s live status, activity LED and raw data.</li>
+      <li>The main screen stays one row per input or output type. Tap a row to open its page, manage its instances (add, rename, reorder, duplicate, enable or remove), and inspect each instance’s live status, activity LED and raw data. OGN rows show the OGN emblem. Connection status includes a per-second reconnect countdown while a retry is waiting.</li>
+      <li>The main screen <code>⋮</code> menu opens <strong>My aircraft</strong> and <strong>Refresh OGN DDB</strong>.</li>
       <li>Switches, input priority order, devices, addresses and ports take effect while the app is still running, and editing or renaming one connection does not restart the others.</li>
       <li>An <strong>About</strong> link under the version on the main screen opens this website.</li>
     </ul>
 
     <h2>Raw data</h2>
     <ul>
-      <li>Each input (including Internal GPS) and each output instance has its own live raw-data view.</li>
+      <li>Each input (including Internal GPS) and each output, including Push to OGN, has its own live raw-data view.</li>
       <li>The raw line is green, the time is gray, and an on-the-fly decode in teal is shown alongside FLARM NMEA, GPS NMEA, OGN APRS, GDL 90 and dump1090 messages (with a remembered Decode on/off toggle).</li>
       <li>A compact top bar holds pause, a collapsible filter, the decode toggle, clear, copy and share so the log fills almost the whole screen.</li>
-      <li>When the OGN Devices Database cache is loaded, decoded traffic entries also show the aircraft’s registration, contest number and model as a <code>DDB:</code> comma-separated suffix (for example, <code>DDB: 3B7B9E, F-ZBPM, CN:FSC, BK 117</code>).</li>
+      <li>When the OGN Devices Database cache is loaded and Decode is on, decoded traffic entries also show the aircraft’s registration, contest number and model as a <code>DDB:</code> comma-separated suffix (for example, <code>DDB: 3B7B9E, F-ZBPM, CN:FSC, BK 117</code>). Those <code>DDB:</code> notes are hidden when Decode is off.</li>
+      <li>When Push to OGN reuses an enabled OGN input connection, both the OGN input and Push to OGN Raw Data views show the shared OGN session traffic.</li>
       <li>You can select, copy or share the log, for example to send it with a support request.</li>
       <li>For Internal GPS, the view shows each fix, and the native NMEA when the device provides it.</li>
       <li>Raw data is recorded only while a raw-data view is open, in an in-memory buffer of up to 768 KB per open view, and cleared when closed.</li>

@@ -29,6 +29,16 @@
     <p class="lede">Changes in each Nmea Mixer release, newest first.</p>
 
     <section class="release">
+      <h2>Version 0.0.27</h2>
+      <p class="meta">27 December 2026</p>
+      <ul>
+        <li>Added a <strong>Push to OGN</strong> output (off by default) that sends your aircraft’s own valid GPS position to the Open Glider Network with an adaptive interval (about every minute while stationary, every 20 s on a steady track, and down to 1 s during turns, speed changes, or sharp vertical-speed changes). Under <strong>Advanced</strong>, it reuses an enabled OGN input connection by default or opens an independent TCP connection, and can optionally include registration, contest number and aircraft model even when they already match the OGN Devices Database. For real flying aircraft only.</li>
+        <li>Added a shared <strong>My aircraft</strong> page in the main screen <code>⋮</code> menu storing your device ID, address type (FLARM, ICAO, OGN or Random), aircraft type, callsign/registration, contest number, aircraft model and optional extra own IDs to filter—used live by Push to OGN, GDL 90 ownship reports and traffic filtering, with live OGN Devices Database lookup and pre-fill.</li>
+        <li>Added <strong>Refresh OGN DDB</strong> in the main screen <code>⋮</code> menu to force a fresh OGN Devices Database download, hid <code>DDB:</code> notes in Raw Data when Decode is off, showed shared OGN session traffic in both the OGN input and Push to OGN Raw Data views, and added per-second reconnect countdowns and the OGN emblem on OGN rows.</li>
+      </ul>
+    </section>
+
+    <section class="release">
       <h2>Version 0.0.26</h2>
       <p class="meta">23 December 2026</p>
       <ul>
